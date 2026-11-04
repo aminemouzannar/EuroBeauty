@@ -9,6 +9,8 @@
       'Home': 'الرئيسية', 'Skincare': 'العناية بالبشرة', 'Haircare': 'العناية بالشعر', 'Footcare': 'العناية بالقدمين', 'All Products': 'جميع المنتجات', 'Request Products': 'طلب المنتجات', 'Contact': 'اتصل بنا', 'Search products': 'ابحث عن المنتجات', 'Our Products': 'منتجاتنا', 'Looking for something else?': 'هل تبحث عن منتج آخر؟', 'Request your favorite products': 'اطلب منتجاتك المفضلة', 'Add to Cart': 'أضف إلى السلة', 'Your Basket': 'سلة التسوق', 'Your Favorites': 'منتجاتك المفضلة', 'Request More Products': 'طلب المزيد من المنتجات', 'Review the products you have selected.': 'راجع المنتجات التي اخترتها.', 'Your basket is ready when you are.': 'سلتك بانتظارك.', 'Order Summary': 'ملخص الطلب', 'Items': 'المنتجات', 'Product subtotal': 'المجموع الفرعي للمنتجات', 'At checkout': 'عند إتمام الشراء', 'Full name': 'الاسم الكامل', 'Email address': 'البريد الإلكتروني', 'Phone number': 'رقم الهاتف', 'Message (optional)': 'رسالة (اختياري)', 'Send order request': 'إرسال طلب الشراء', 'Complete the form to send your basket as an order request.': 'أكمل النموذج لإرسال محتويات سلتك كطلب شراء.', 'Your basket is empty': 'سلة التسوق فارغة', 'Discover authentic German beauty products on our home page.': 'اكتشف منتجات التجميل الألمانية الأصلية على صفحتنا الرئيسية.', 'Start shopping': 'ابدأ التسوق', 'Continue shopping': 'متابعة التسوق', 'Back to home': 'العودة إلى الرئيسية', 'Remove': 'إزالة', 'Price pending': 'السعر قيد التحديد', 'Price confirmed before checkout': 'يُؤكد السعر قبل إتمام الشراء', 'Add to basket': 'أضف إلى السلة', 'Save the German beauty products you love.': 'احفظ منتجات التجميل الألمانية التي تحبها.', 'Your favorite products will be saved here.': 'ستظهر منتجاتك المفضلة هنا.', 'No favorites yet': 'لا توجد منتجات مفضلة بعد', 'Tap the heart on any product to save it here.': 'اضغط على رمز القلب لأي منتج لحفظه هنا.', 'Explore products': 'تصفح المنتجات', 'More to discover': 'المزيد لاكتشافه', 'This collection is ready for the additional products you add later.': 'ستظهر هنا المنتجات الإضافية عند إضافتها.', "Can't find your product?": 'ألم تعثر على المنتج الذي تبحث عنه؟', 'Your Request List': 'قائمة طلباتك', 'Products you select will appear here.': 'ستظهر المنتجات التي تختارها هنا.', 'Your request list is empty.': 'قائمة طلباتك فارغة.', 'Product Description': 'وصف المنتج', 'Ingredients': 'المكونات', 'Directions for Use': 'طريقة الاستخدام', 'Authentic German beauty, delivered with care.': 'جمال ألماني أصيل، يصلك بعناية.', 'Favorites': 'المفضلة', 'Basket': 'السلة', 'Add request': 'إضافة طلب', 'Qty': 'الكمية', 'Selected': 'محدد'
     }
   };
+  Object.assign(translations.es, { Taxes: 'Impuestos' });
+  Object.assign(translations.ar, { Taxes: 'الضرائب' });
   Object.assign(translations.es, {
     'Tell us which products you’re looking for. Share the product names, brands, or any details you have, and we’ll contact you soon.': 'Cuéntanos qué productos buscas. Indica sus nombres, marcas o cualquier detalle que tengas y nos pondremos en contacto contigo pronto.',
     'Products you’re looking for': 'Productos que buscas',
@@ -247,6 +249,7 @@
     'Balea Beauty Collagen Day Cream SPF 15, 50 ml': ['Crema de día con colágeno Balea Beauty SPF 15, 50 ml', 'كريم نهاري بالكولاجين من Balea Beauty بعامل حماية SPF 15، 50 مل'],
     'Balea Beauty Collagen Night Cream, 50 ml': ['Crema de noche con colágeno Balea Beauty, 50 ml', 'كريم ليلي بالكولاجين من Balea Beauty، 50 مل'],
     'Balea Milk Fat Camomile, 250 ml': ['Crema de grasa láctea y manzanilla Balea, 250 ml', 'كريم دهن الحليب والبابونج من Balea، 250 مل'],
+    'Balea Baking Soda & Zinc Deodorant Cream, 50 ml': ['Crema desodorante Balea con bicarbonato y zinc, 50 ml', 'كريم مزيل العرق من Balea بصودا الخبز والزنك، 50 مل'],
     'Melkfett Ringelblume (Calendula) – Rich Moisturizing Skin Care Cream, 250 ml': ['Crema hidratante rica de caléndula (Melkfett Ringelblume), 250 ml', 'كريم عناية غني ومرطب بالآذريون (كالنديولا)، 250 مل'],
     'Selfie Project Anti-Pimple Stars, 20 pcs': ['Parches estrella anti granitos Selfie Project, 20 uds.', 'لصقات النجوم من Selfie Project لمقاومة البثور، 20 قطعة'],
     'Balea PROFESSIONAL Plex Care Shampoo, 250 ml': ['Champú Plex Care Balea PROFESSIONAL, 250 ml', 'شامبو Plex Care من Balea PROFESSIONAL، 250 مل'],
@@ -282,6 +285,8 @@
   });
   translations.es['BaleaGlass Skin Collagen Mask, 1 pc'] = productTitles['Balea Glass Skin Collagen Mask, 1 pc'][0];
   translations.ar['BaleaGlass Skin Collagen Mask, 1 pc'] = productTitles['Balea Glass Skin Collagen Mask, 1 pc'][1];
+  translations.es['Operated by Liyana LLC'] = 'Operado por Liyana LLC';
+  translations.ar['Operated by Liyana LLC'] = 'تديرها Liyana LLC';
   Object.assign(translations.es, {
     "Tell us what you're looking for": 'Cuéntanos qué producto buscas',
     'Send us your product request and we’ll contact you soon.': 'Envíanos tu solicitud y nos pondremos en contacto contigo pronto.',
@@ -427,7 +432,4 @@
     }))).observe(document.body, { childList: true, subtree: true });
   });
 })();
-
-
-
 
