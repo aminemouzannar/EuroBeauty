@@ -36,7 +36,18 @@
     .button { display:inline-flex; align-items:center; gap:10px; padding:12px 23px; border-radius:22px; background:var(--rose); color:white; font-size:13px; font-weight:600; transition:.2s ease; }
     .button:hover, .add:hover { background:var(--rose-dark); transform:translateY(-2px); }
     .hero-image { line-height:0; overflow:hidden; background:var(--blush); }
-    .hero-image img { display:block; width:70%; height:auto; margin:0 auto; }
+    .hero-image img { display:block; width:92%; height:auto; margin:0 auto; }
+    .holiday-info { display:grid; grid-template-columns:1.2fr repeat(3,1fr); align-items:stretch; gap:0; margin:18px 5% 16px; border:1px solid #e2d3c1; border-radius:8px; background:#fffaf7; box-shadow:0 10px 28px rgba(95,72,54,.10); overflow:hidden; }
+    .holiday-info-title { position:relative; min-height:104px; display:flex; flex-direction:column; justify-content:center; padding:18px 24px; background:linear-gradient(135deg,#b85f67,#8f3942); color:#fffaf5; }
+    .holiday-info-title::after { content:''; position:absolute; left:24px; bottom:13px; width:42px; height:2px; background:#efcf82; }
+    .holiday-info-title strong { font:500 25px/1 'Playfair Display',serif; }
+    .holiday-info-dates { margin-top:10px; max-width:none; color:#fffaf5; font-size:12px; line-height:1.2; font-weight:800; letter-spacing:.8px; text-transform:uppercase; }
+    .holiday-info-limit { margin-top:5px; max-width:none; color:#efcf82; font-size:8px; line-height:1.2; font-weight:800; letter-spacing:1.2px; text-transform:uppercase; }
+    .holiday-info-item { position:relative; min-height:104px; display:flex; flex-direction:column; justify-content:center; padding:16px 16px 16px 62px; border-left:1px solid #eadfd5; background:linear-gradient(145deg,#fffaf7,#fffdfb); }
+    .holiday-info-icon { position:absolute; left:15px; top:50%; width:36px; height:36px; display:grid; place-items:center; border:1px solid #d2b66f; border-radius:50%; transform:translateY(-50%); background:#fbf4e8; color:#8f3942; box-shadow:0 0 0 4px #fffaf7; }
+    .holiday-info-icon svg { width:20px; height:20px; fill:none; stroke:currentColor; stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round; }
+    .holiday-info-item strong { color:#315b45; font-size:14px; line-height:1.2; }
+    .holiday-info-item span { margin-top:7px; color:#777069; font-size:8px; line-height:1.35; text-transform:uppercase; letter-spacing:.7px; }
     .section { padding:12px 5% 0; }
     .tile-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:12px; }
     .tile { min-height:151px; display:flex; align-items:center; padding:20px; background:var(--blush); border-radius:7px; overflow:hidden; background-position:center; background-size:cover; }
@@ -88,7 +99,9 @@
     .sku { display:block; margin:0 0 3px; color:var(--muted); font-size:9px; font-weight:600; letter-spacing:.4px; }
     .stars { color:#eea900; font-size:13px; letter-spacing:1px; }
     .review { color:#777; font-size:9px; }
-    .price { margin:0 0 6px; font-size:13px; font-weight:700; }
+    .price { display:flex; align-items:baseline; gap:6px; margin:0 0 6px; font-size:13px; font-weight:700; }
+    .price-original { color:#171717; text-decoration:line-through; text-decoration-thickness:1px; }
+    .price-sale { color:#b43f49; }
     .product-cart-controls { display:grid; grid-template-columns:48px minmax(0,1fr); gap:5px; align-items:stretch; margin-top:auto; }
     .product-basket-status { grid-column:1 / -1; display:flex; align-items:center; justify-content:space-between; gap:6px; min-height:15px; color:var(--rose-dark); font-size:10px; font-weight:600; }
     .product-basket-status[hidden] { visibility:hidden; }
@@ -168,6 +181,14 @@
       .product-quantity { padding:5px 2px; font-size:10px; }
       .add { min-height:32px; padding:5px 2px; font-size:10px; }
       .hero-image img { width:100%; }
+      .holiday-info { grid-template-columns:1fr; margin:12px 4% 16px; border-radius:7px; }
+      .holiday-info-title { min-height:92px; align-items:center; padding:18px 16px 22px; text-align:center; }
+      .holiday-info-title::after { left:50%; bottom:12px; transform:translateX(-50%); }
+      .holiday-info-dates { font-size:12px; }
+      .holiday-info-limit { font-size:8px; }
+      .holiday-info-item { min-height:76px; align-items:flex-start; justify-content:center; padding:14px 14px 14px 58px; border-left:0; border-top:1px solid #eadfd5; text-align:left; }
+      .holiday-info-icon { left:14px; width:32px; height:32px; }
+      .holiday-info-icon svg { width:18px; height:18px; }
       .lightbox-panel { display:grid; grid-template-columns:1fr; gap:14px; width:calc(100vw - 24px); max-height:calc(100dvh - 24px); overflow-y:auto; padding:18px 14px 16px; }
       .lightbox-close { top:8px; right:8px; }
       .lightbox-stage { width:100%; min-height:190px; padding:0 34px; }
@@ -200,7 +221,13 @@
     <div class="actions" aria-label="Store actions"><a class="favorite" href="favorites.html" aria-label="Favorites">♡<b class="icon-count favorite-count">0</b></a><a class="cart" href="basket.html" aria-label="Basket">🛒<b class="icon-count basket-count">0</b></a></div>
   </header>
   <main id="top">
-    <section class="hero-image" aria-label="German beauty products"><img src="images/5afa0e5d-0048-4709-b54c-5ff2aadc339f.png" alt="Authentic German beauty products delivered across the USA"></section>
+    <section class="hero-image" aria-label="Holiday sale"><img src="images/WhatsApp Image 2026-12-19 at 10.58.08.jpeg" alt="EuroBeauty holiday sale: 15 percent off all items, 25 percent off when you buy more than three items, and free delivery on all orders"></section>
+    <aside class="holiday-info" aria-label="Holiday sale information">
+      <div class="holiday-info-title"><strong>The Holiday Sale</strong><span class="holiday-info-dates">December 20th - January 1st</span><span class="holiday-info-limit">Limited Time Only</span></div>
+      <div class="holiday-info-item"><span class="holiday-info-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20.59 13.41 11 3.83A2.41 2.41 0 0 0 9.31 3H5a2 2 0 0 0-2 2v4.31c0 .64.25 1.25.71 1.71l9.59 9.59a2.41 2.41 0 0 0 3.41 0l3.88-3.88a2.41 2.41 0 0 0 0-3.32Z"/><circle cx="7.5" cy="7.5" r="1.25"/></svg></span><strong>15% off all items</strong><span>Shop the full beauty collection</span></div>
+      <div class="holiday-info-item"><span class="holiday-info-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M10 17h4V5H2v12h3"/><path d="M14 9h4l4 4v4h-3"/><circle cx="7.5" cy="17.5" r="2.5"/><circle cx="16.5" cy="17.5" r="2.5"/></svg></span><strong>Free Michigan delivery</strong><span>Limited time · December 20 - January 1</span></div>
+      <div class="holiday-info-item"><span class="holiday-info-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg></span><strong>25% off 3 or more items</strong><span>Applied to the whole order</span></div>
+    </aside>
     <section class="section" id="bestsellers"><div class="products-intro"><h2>Our Products</h2></div><p class="search-empty" id="search-empty" hidden>No products match your search. Try another product name or <a href="request-products.html">request your favorite products</a>.</p>
       <div class="product-category" id="skincare"><h3>Skincare</h3><section class="skin-finder" aria-labelledby="skin-finder-title"><h4 id="skin-finder-title">Find your skincare match</h4><p class="skin-finder-intro">Answer two quick questions for product suggestions from our skincare range.</p><form class="skin-finder-form" id="skin-finder-form"><label for="skin-type">What is your skin type?<select id="skin-type" required><option value="" selected disabled>Choose skin type</option><option value="dry">Dry</option><option value="oily">Oily</option><option value="combination">Combination</option><option value="sensitive">Sensitive</option><option value="normal">Normal</option></select></label><label for="skin-goal">What would you like help with?<select id="skin-goal" required><option value="" selected disabled>Choose a goal</option><option value="hydration">Hydration</option><option value="pores">Oil or pores</option><option value="blemishes">Blemishes</option><option value="fine-lines">Fine lines</option><option value="glow">A brighter looking glow</option><option value="soothing">Soothing care</option></select></label><button type="submit">Show my matches</button></form><div class="skin-results" id="skin-results" aria-live="polite" hidden></div></section>
 <section class="product-subcategory"><h4>Face Care</h4><div class="products">
@@ -325,7 +352,7 @@
           product.dataset.price = String(price);
           const priceLabel = document.createElement('span');
           priceLabel.className = 'price';
-          priceLabel.textContent = window.formatEuroBeautyPrice(price);
+          priceLabel.innerHTML = `<span class="price-original">${window.formatEuroBeautyPrice(price)}</span><span class="price-sale">${window.formatEuroBeautyPrice(window.getEuroBeautySalePrice(price))}</span>`;
           product.querySelector('.product-name').insertAdjacentElement('afterend', priceLabel);
         }
         const favoriteButton = document.createElement('button');
@@ -394,7 +421,12 @@
       lightboxProductId.textContent = galleryProductId ? `Product ID: ${galleryProductId}` : '';
       lightboxProductId.hidden = !galleryProductId;
       const price = activeProduct?.dataset.price;
-      lightboxProductPrice.textContent = price !== undefined ? window.formatEuroBeautyPrice(Number(price)) : '';
+      if (price !== undefined) {
+        const originalPrice = Number(price);
+        lightboxProductPrice.innerHTML = `<span class="price-original">${window.formatEuroBeautyPrice(originalPrice)}</span> <span class="price-sale">${window.formatEuroBeautyPrice(window.getEuroBeautySalePrice(originalPrice))}</span>`;
+      } else {
+        lightboxProductPrice.textContent = '';
+      }
       lightboxProductPrice.hidden = price === undefined;
     };
 

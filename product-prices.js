@@ -32,5 +32,9 @@ window.EUROBEAUTY_PRODUCT_PRICES = Object.freeze({
 window.formatEuroBeautyPrice = (price) => new Intl.NumberFormat('en-US', {
   style: 'currency',
   currency: 'USD',
-  maximumFractionDigits: 0,
+  minimumFractionDigits: Number.isInteger(Number(price)) ? 0 : 2,
+  maximumFractionDigits: 2,
 }).format(price);
+
+window.getEuroBeautySalePrice = (price) => Number(price) * 0.85;
+window.getEuroBeautyBasketPrice = (price, itemCount) => Number(price) * (itemCount >= 3 ? 0.75 : 0.85);
